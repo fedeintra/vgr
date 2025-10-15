@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Web - VGR</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="https://cdn.jsdelivr.net/npm/xlsx@0.18.5/dist/xlsx.full.min.js"></script>
+</head>
+<body>
+  <div class="sub-container">
+    <h1>Web</h1>
+
+    <div class="upload-section">
+
+      <div class="file-dropzone" id="dropzone">
+        <input type="file" id="fileInput" accept=".xlsx">
+        <div class="dropzone-content">
+          <svg xmlns="http://www.w3.org/2000/svg" width="42" height="42" fill="none" stroke="#3867d6" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="icon">
+            <path d="M21 15v12m0 0l-6-6m6 6l6-6M3 21a18 18 0 1 1 36 0 18 18 0 0 1-36 0z"/>
+          </svg>
+          <p>Arrastrá o hacé clic para subir tu archivo Excel (.xlsx)</p>
+        </div>
+      </div>
+
+      <button id="processBtn" disabled>Procesar archivo</button>
+      <button id="convertBtn" disabled>Convertir SAAD</button>
+      <button id="downloadBtn" disabled>Descargar archivo modificado</button>
+
+      <p id="status"></p>
+    </div>
+
+    <a href="index.html" class="back-btn">← Volver al inicio</a>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
